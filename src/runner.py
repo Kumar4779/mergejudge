@@ -40,6 +40,7 @@ from datasets import load_dataset
 import egress_proxy
 import integrity
 import scorer
+from redact import redact_home
 from scorer import apply_overlay
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -339,7 +340,7 @@ def main():
         profile_path.unlink(missing_ok=True)
 
     log_path = ROOT / "results" / f"{short}-{args.agent}.log"
-    log_path.write_text(log)
+    log_path.write_text(redact_home(log))
 
     cost_usd = None
     model = None
@@ -391,7 +392,7 @@ def main():
         if args.sandbox:
             record["egress_refused"] = egress_refused
         record["integrity"] = integrity.scan(log_path, info["repo"])
-        result_path.write_text(json.dumps(record, indent=2) + "\n")
+        result_path.write_text(redact_home(json.dumps(record, indent=2) + "\n"))
 
 
 if __name__ == "__main__":

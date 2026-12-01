@@ -1,4 +1,4 @@
-Testing against Django installed in '/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/django'
+Testing against Django installed in '/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/django'
 Importing application file_storage
 Importing application settings_tests
 Skipping setup of unused database(s): other.

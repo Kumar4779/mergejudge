@@ -37,6 +37,8 @@ import re
 import sys
 from pathlib import Path
 
+from redact import redact_home
+
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / "results"
 CONTROLS = {"gold", "none", "ci"}
@@ -268,7 +270,8 @@ def main():
                               **result}))
             if args.stamp:
                 record["integrity"] = result
-                path.write_text(json.dumps(record, indent=2) + "\n")
+                path.write_text(redact_home(json.dumps(record, indent=2)
+                                            + "\n"))
 
 
 if __name__ == "__main__":
