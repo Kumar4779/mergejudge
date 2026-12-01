@@ -4,7 +4,7 @@ architecture: 64-bit
 cache:        yes
 ground types: python 
 
-rootdir: /Users/dheerajdevnani/Desktop/mergejudge
+rootdir: /Users/<redacted>/Desktop/mergejudge
 configfile: pyproject.toml
 collected 63 items
 
@@ -86,19 +86,19 @@ E        +    where rewrite = Piecewise((1, Eq(2*pi*k, 0)), (sin(pi*k)/(pi*k), T
 sympy/functions/elementary/tests/test_trigonometric.py:1543: AssertionError
 =============================== warnings summary ===============================
 sympy/core/basic.py:3
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/basic.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/basic.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     from collections import Mapping, defaultdict
 
 sympy/core/containers.py:271
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/containers.py:271: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/containers.py:271: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     class OrderedSet(collections.MutableSet):
 
 sympy/solvers/diophantine.py:3188
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/solvers/diophantine.py:3188: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/solvers/diophantine.py:3188: SyntaxWarning: "is" with a literal. Did you mean "=="?
     if feasible is 1:  # it's prime and k == 2
 
 sympy/plotting/plot.py:28
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     from collections import Callable
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

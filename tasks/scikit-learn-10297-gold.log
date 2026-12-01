@@ -1,6 +1,6 @@
 ============================= test session starts ==============================
-platform darwin -- Python 3.7.12, pytest-3.10.1, py-1.11.0, pluggy-1.2.0 -- /Users/dheerajdevnani/Desktop/mergejudge/envs/scikit-learn-py37/bin/python
-rootdir: /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-scikit-learn-10297, inifile: setup.cfg
+platform darwin -- Python 3.7.12, pytest-3.10.1, py-1.11.0, pluggy-1.2.0 -- /Users/<redacted>/Desktop/mergejudge/envs/scikit-learn-py37/bin/python
+rootdir: /Users/<redacted>/Desktop/mergejudge/worktrees/handval-scikit-learn-10297, inifile: setup.cfg
 collecting ... collected 36 items
 
 sklearn/linear_model/tests/test_ridge.py::test_ridge PASSED              [  2%]

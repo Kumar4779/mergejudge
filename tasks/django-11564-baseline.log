@@ -1,4 +1,4 @@
-Testing against Django installed in '/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/django'
+Testing against Django installed in '/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/django'
 Importing application file_storage
 Importing application settings_tests
 Skipping setup of unused database(s): other.
@@ -298,7 +298,7 @@ test_tuple_settings (settings_tests.tests.TestListSettings) ... ok
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath', MEDIA_URL='path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'path/' != '/somesubpath/path/'
 - path/
@@ -309,7 +309,7 @@ AssertionError: 'path/' != '/somesubpath/path/'
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath/', MEDIA_URL='path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'path/' != '/somesubpath/path/'
 - path/
@@ -320,7 +320,7 @@ AssertionError: 'path/' != '/somesubpath/path/'
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/', MEDIA_URL='path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'path/' != '/path/'
 - path/
@@ -332,7 +332,7 @@ AssertionError: 'path/' != '/path/'
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath/', MEDIA_URL='htp://myhost.com/path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'htp://myhost.com/path/' != '/somesubpath/htp://myhost.com/path/'
 - htp://myhost.com/path/
@@ -344,7 +344,7 @@ AssertionError: 'htp://myhost.com/path/' != '/somesubpath/htp://myhost.com/path/
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath/', MEDIA_URL='')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: '' != '/somesubpath/'
 + /somesubpath/
@@ -353,7 +353,7 @@ AssertionError: '' != '/somesubpath/'
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath', STATIC_URL='path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'path/' != '/somesubpath/path/'
 - path/
@@ -364,7 +364,7 @@ AssertionError: 'path/' != '/somesubpath/path/'
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath/', STATIC_URL='path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'path/' != '/somesubpath/path/'
 - path/
@@ -375,7 +375,7 @@ AssertionError: 'path/' != '/somesubpath/path/'
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/', STATIC_URL='path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'path/' != '/path/'
 - path/
@@ -387,7 +387,7 @@ AssertionError: 'path/' != '/path/'
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath/', STATIC_URL='htp://myhost.com/path/')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: 'htp://myhost.com/path/' != '/somesubpath/htp://myhost.com/path/'
 - htp://myhost.com/path/
@@ -399,7 +399,7 @@ AssertionError: 'htp://myhost.com/path/' != '/somesubpath/htp://myhost.com/path/
 FAIL: test_add_script_name_prefix (settings_tests.tests.MediaURLStaticURLPrefixTest) (script_name='/somesubpath/', STATIC_URL='')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
+  File "/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11564/tests/settings_tests/tests.py", line 616, in test_add_script_name_prefix
     self.assertEqual(getattr(settings, setting), expected_path)
 AssertionError: '' != '/somesubpath/'
 + /somesubpath/

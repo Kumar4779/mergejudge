@@ -1,6 +1,6 @@
 ============================= test session starts ==============================
 platform darwin -- Python 3.7.12, pytest-3.10.1, py-1.11.0, pluggy-1.2.0
-rootdir: /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-scikit-learn-10297, inifile: setup.cfg
+rootdir: /Users/<redacted>/Desktop/mergejudge/worktrees/handval-scikit-learn-10297, inifile: setup.cfg
 collected 36 items
 
 sklearn/linear_model/tests/test_ridge.py .......................F....... [ 86%]

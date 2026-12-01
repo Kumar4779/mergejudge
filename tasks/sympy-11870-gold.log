@@ -4,7 +4,7 @@ architecture: 64-bit
 cache:        yes
 ground types: python 
 
-rootdir: /Users/dheerajdevnani/Desktop/mergejudge
+rootdir: /Users/<redacted>/Desktop/mergejudge
 configfile: pyproject.toml
 collected 63 items
 
@@ -39,15 +39,15 @@ E               sympy.utilities.pytest.XFail: test_sin_cos_with_infinity
 sympy/utilities/pytest.py:121: XFail
 =============================== warnings summary ===============================
 sympy/core/basic.py:3
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/basic.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/basic.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     from collections import Mapping, defaultdict
 
 sympy/core/containers.py:271
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/containers.py:271: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/core/containers.py:271: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     class OrderedSet(collections.MutableSet):
 
 sympy/plotting/plot.py:28
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-11870/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     from collections import Callable
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

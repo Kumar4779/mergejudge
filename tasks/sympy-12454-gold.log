@@ -4,7 +4,7 @@ architecture: 64-bit
 cache:        yes
 ground types: python 
 
-rootdir: /Users/dheerajdevnani/Desktop/mergejudge
+rootdir: /Users/<redacted>/Desktop/mergejudge
 configfile: pyproject.toml
 collected 152 items
 
@@ -350,23 +350,23 @@ E       sympy.utilities.pytest.Skipped: NumPy must be available to test creating
 sympy/utilities/pytest.py:130: Skipped
 =============================== warnings summary ===============================
 sympy/core/basic.py:3
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/core/basic.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/core/basic.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     from collections import Mapping
 
 sympy/matrices/matrices.py:3589
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/matrices/matrices.py:3589: DeprecationWarning: invalid escape sequence \m
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/matrices/matrices.py:3589: DeprecationWarning: invalid escape sequence \m
     """
 
 sympy/plotting/plot.py:28
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/plotting/plot.py:28: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     from collections import Callable
 
 worktrees/handval-sympy-12454/sympy/matrices/tests/test_matrices.py::test_refine
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/assumptions/sathandlers.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/assumptions/sathandlers.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     from collections import MutableMapping, defaultdict
 
 worktrees/handval-sympy-12454/sympy/matrices/tests/test_matrices.py::test_hash
-  /Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/matrices/tests/test_matrices.py:2450: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  /Users/<redacted>/Desktop/mergejudge/worktrees/handval-sympy-12454/sympy/matrices/tests/test_matrices.py:2450: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
     assert not isinstance(cls.eye(1), collections.Hashable)
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

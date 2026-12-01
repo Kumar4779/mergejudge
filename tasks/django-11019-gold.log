@@ -1,4 +1,4 @@
-Testing against Django installed in '/Users/dheerajdevnani/Desktop/mergejudge/worktrees/handval-django-11019/django'
+Testing against Django installed in '/Users/<redacted>/Desktop/mergejudge/worktrees/handval-django-11019/django'
 Importing application forms_tests
 Importing application admin_inlines
 Importing application admin_widgets

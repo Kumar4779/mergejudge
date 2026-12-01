@@ -1,6 +1,6 @@
 ============================= test session starts ==============================
 platform darwin -- Python 3.9.25, pytest-6.2.5, py-1.11.0, pluggy-1.6.0
-rootdir: /Users/dheerajdevnani/Desktop/mergejudge/worktrees/matplotlib-18869-handval, configfile: pytest.ini
+rootdir: /Users/<redacted>/Desktop/mergejudge/worktrees/matplotlib-18869-handval, configfile: pytest.ini
 collected 8 items
 
 lib/matplotlib/tests/test_matplotlib.py FFFF....                         [100%]

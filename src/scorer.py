@@ -31,6 +31,8 @@ from pathlib import Path
 
 from datasets import load_dataset
 
+from redact import redact_home
+
 ROOT = Path(__file__).resolve().parent.parent
 TEST_TIMEOUT_S = 5 * 60  # same test timeout as src/runner.py
 
@@ -443,7 +445,7 @@ def main():
     if old_agent and old_agent != args.agent:
         merged["agent"] = old_agent
         merged["agent_key"] = args.agent
-    out_path.write_text(json.dumps(merged, indent=2) + "\n")
+    out_path.write_text(redact_home(json.dumps(merged, indent=2) + "\n"))
 
     print(json.dumps(result, indent=2))
     print("verdict:", result["verdict"], "->", out_path.relative_to(ROOT))
